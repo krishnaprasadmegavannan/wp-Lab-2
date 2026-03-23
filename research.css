@@ -1,0 +1,18 @@
+/* External CSS */
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.card {
+    background-color: blue; /* lowest priority */
+    padding: 20px;
+    margin: 15px;
+    border: 2px solid black;
+    line-height: 1.5;
+}
+
+#main-title {
+    text-align: center;
+    color: purple; /* highest priority */
+}

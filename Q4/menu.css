@@ -1,0 +1,21 @@
+.menu-item {
+    padding: 15px;
+    margin: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+    text-align: center;
+    font-family: Arial;
+    line-height: 1.5;
+}
+
+.veg {
+    color: green;
+}
+
+.spicy {
+    color: red;
+}
+
+#chef-special {
+    background-color: lightyellow;
+}

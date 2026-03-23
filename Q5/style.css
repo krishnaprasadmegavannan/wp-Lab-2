@@ -1,0 +1,14 @@
+body {
+    font-family: Arial;
+}
+
+.card {
+    border: 2px solid black;
+    padding: 15px;
+    margin: 10px;
+}
+
+.hero {
+    background-color: lightblue;
+    text-align: center;
+}
